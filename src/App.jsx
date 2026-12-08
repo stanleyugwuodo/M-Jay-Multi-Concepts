@@ -24,7 +24,7 @@ const handleProductImageError = (event, productId) => {
     event.currentTarget.src = fallback;
   }
 };
-\nconst categories = ['All Products','Non-Alcoholic Wines','Non-Sugary Snacks','Date Products'];
+const categories = ['All Products','Non-Alcoholic Wines','Non-Sugary Snacks','Date Products'];
 
 function App(){
  const [active,setActive]=useState('All Products'); const [query,setQuery]=useState(''); const [bag,setBag]=useState([]); const [drawer,setDrawer]=useState(false); const [mobile,setMobile]=useState(false); const [toast,setToast]=useState('');
